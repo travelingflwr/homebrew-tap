@@ -1,4 +1,4 @@
-class Rdxt < Formula
+class Rextree < Formula
   desc "Live file tree for Claude Code in a Rex pane"
   homepage "https://github.com/travelingflwr/rex-tree"
   version "0.1.0"
