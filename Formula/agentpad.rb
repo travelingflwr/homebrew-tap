@@ -1,28 +1,28 @@
 class Agentpad < Formula
   desc "Claude Code, at home in Rex: approval sheets and an agent board drawn with kitty graphics"
   homepage "https://github.com/travelingflwr/agentpad"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/travelingflwr/agentpad/releases/download/v0.5.0/agentpad_0.5.0_darwin_arm64.tar.gz"
-      sha256 "a9612641b5f7860dea4ddee5d9f060203a24df31732fa387ecde6450e4e254b9"
+      url "https://github.com/travelingflwr/agentpad/releases/download/v0.5.1/agentpad_0.5.1_darwin_arm64.tar.gz"
+      sha256 "8fd7c86639e0f08e51ad927bfc7e8747cfed2249af83ae0db5ec80df96edd903"
     end
     on_intel do
-      url "https://github.com/travelingflwr/agentpad/releases/download/v0.5.0/agentpad_0.5.0_darwin_amd64.tar.gz"
-      sha256 "6418a81a3f4e6dd5107a8c4b81f3a00ff857b7eb58843030ecde2e06427620de"
+      url "https://github.com/travelingflwr/agentpad/releases/download/v0.5.1/agentpad_0.5.1_darwin_amd64.tar.gz"
+      sha256 "1002d93943b409ced5ca6d2c12e9df96b747c4de95f71272670082954a00aef2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/travelingflwr/agentpad/releases/download/v0.5.0/agentpad_0.5.0_linux_arm64.tar.gz"
-      sha256 "13bbe62d6db3bcd22dd4f7fb334d224f3d6ad3f87d1f666152bbc3994c9f1588"
+      url "https://github.com/travelingflwr/agentpad/releases/download/v0.5.1/agentpad_0.5.1_linux_arm64.tar.gz"
+      sha256 "8fcd55e9a57b56161e96a8c10d6315483516872ad7a3cd109b5d448263bf0157"
     end
     on_intel do
-      url "https://github.com/travelingflwr/agentpad/releases/download/v0.5.0/agentpad_0.5.0_linux_amd64.tar.gz"
-      sha256 "0a37415d83bda642fc3bd75b065f44bcdc6469a18b974b188df892bc5d8fbdb4"
+      url "https://github.com/travelingflwr/agentpad/releases/download/v0.5.1/agentpad_0.5.1_linux_amd64.tar.gz"
+      sha256 "5d6c9f905abf231bb46d6c31bfac4f84286f8e9f77ee5b4dee19f514b405d4cd"
     end
   end
 
@@ -40,6 +40,6 @@ class Agentpad < Formula
   end
 
   test do
-    assert_match "agentpad v0.5.0", shell_output("#{bin}/agentpad --version")
+    assert_match "agentpad v0.5.1", shell_output("#{bin}/agentpad --version")
   end
 end
