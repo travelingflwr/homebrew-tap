@@ -1,28 +1,28 @@
 class Rextree < Formula
   desc "Live file tree for Claude Code in a Rex pane"
   homepage "https://github.com/travelingflwr/rex-tree"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.4.0/rextree_darwin_arm64.tar.gz"
-      sha256 "dcb0396f16cdf915bf624d156be9404ce41997ac7e80dfae2592f9816122a2b3"
+      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.5.0/rextree_darwin_arm64.tar.gz"
+      sha256 "49043c6c40a4e5cfee4d016803ac8c33c988be5a560f8cbe290449b540a59ac4"
     end
     on_intel do
-      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.4.0/rextree_darwin_amd64.tar.gz"
-      sha256 "1fb38657f466b0684f1f8ddedd2428260533a23134c42cbe8752d8ef63991740"
+      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.5.0/rextree_darwin_amd64.tar.gz"
+      sha256 "97331210af223cf538a617194a0f2d5b242409ff9abe2fc213664282ffbee9fb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.4.0/rextree_linux_arm64.tar.gz"
-      sha256 "ff9c425475a29ab89092a642a2ce1b2812d6f8a0ffadce6ae4c02a03d155e02f"
+      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.5.0/rextree_linux_arm64.tar.gz"
+      sha256 "0f1cacf01299b4fc326d2edcaae3dc29f0faa0112420d3ca8a7037dedc9099b9"
     end
     on_intel do
-      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.4.0/rextree_linux_amd64.tar.gz"
-      sha256 "246f70153d5092dc428760733a2b8cc125d50fd6f52e688c1dbd2ed3f0c6f453"
+      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.5.0/rextree_linux_amd64.tar.gz"
+      sha256 "8ce404a371a8aab49779d7fc0276ab4c43b9f7fa09ec5aaa72bbae7c2a07aab6"
     end
   end
 
@@ -44,6 +44,6 @@ class Rextree < Formula
   end
 
   test do
-    assert_match "rextree v0.4.0", shell_output("#{bin}/rextree --version")
+    assert_match "rextree v0.5.0", shell_output("#{bin}/rextree --version")
   end
 end
