@@ -1,28 +1,28 @@
 class Rdxt < Formula
   desc "Markdown, made for Rex: read and write Markdown as real text in your terminal"
   homepage "https://github.com/travelingflwr/rex-doc"
-  version "0.5.1"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/travelingflwr/rex-doc/releases/download/v0.5.1/rdxt_0.5.1_darwin_arm64.tar.gz"
-      sha256 "4a1a37e558b48bc1c6496d99c3e039c2a81410f1b80607461b6226001d385771"
+      url "https://github.com/travelingflwr/rex-doc/releases/download/v0.6.0/rdxt_0.6.0_darwin_arm64.tar.gz"
+      sha256 "b47f865c51128a252698ab77544da4c1967c539d81fcf0b2be52d605fb4f33e7"
     end
     on_intel do
-      url "https://github.com/travelingflwr/rex-doc/releases/download/v0.5.1/rdxt_0.5.1_darwin_amd64.tar.gz"
-      sha256 "1594c5ac5350dc285f04d3f954df21817f3c3042336413c268bb5e5b73a2966d"
+      url "https://github.com/travelingflwr/rex-doc/releases/download/v0.6.0/rdxt_0.6.0_darwin_amd64.tar.gz"
+      sha256 "17fcb55ab5d454599abdd1df7a6fef3945abee70db07e5ca075693d6d0f11482"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/travelingflwr/rex-doc/releases/download/v0.5.1/rdxt_0.5.1_linux_arm64.tar.gz"
-      sha256 "c1b04e7d16f686461c5bf37532dfaa493c4452a8c7d2634dff3bd62e8ebf44b5"
+      url "https://github.com/travelingflwr/rex-doc/releases/download/v0.6.0/rdxt_0.6.0_linux_arm64.tar.gz"
+      sha256 "49369ed2a7ad4b595bc31abaea3ebad517744dd7a657f19e7642f16626989ebd"
     end
     on_intel do
-      url "https://github.com/travelingflwr/rex-doc/releases/download/v0.5.1/rdxt_0.5.1_linux_amd64.tar.gz"
-      sha256 "a30141918a8a77eefc64a943b935d857147c5292dcdfa7a8a80795fbcd06de94"
+      url "https://github.com/travelingflwr/rex-doc/releases/download/v0.6.0/rdxt_0.6.0_linux_amd64.tar.gz"
+      sha256 "ff68dc8dfa544b72e98c9bec51f9feb808c4432f7cd3dce0b37bd46176a659fa"
     end
   end
 
@@ -40,6 +40,6 @@ class Rdxt < Formula
   end
 
   test do
-    assert_match "rdxt v0.5.1", shell_output("#{bin}/rdxt --version")
+    assert_match "rdxt v0.6.0", shell_output("#{bin}/rdxt --version")
   end
 end
