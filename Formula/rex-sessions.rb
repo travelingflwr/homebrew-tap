@@ -1,28 +1,28 @@
 class RexSessions < Formula
   desc "Every Rex session and agent, on every host, one key away"
   homepage "https://github.com/travelingflwr/rex-sessions"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/travelingflwr/rex-sessions/releases/download/v0.1.0/rex-sessions_darwin_arm64.tar.gz"
-      sha256 "c6a48014c3fb96e9f6529e0d47fba641e3ffb5aa0d31a90100c884a5f80757fe"
+      url "https://github.com/travelingflwr/rex-sessions/releases/download/v0.2.0/rex-sessions_darwin_arm64.tar.gz"
+      sha256 "8389bdd83dcf409f93b918aed8d3e54f8d5e3d4227661a05b0f40e39d108a8f0"
     end
     on_intel do
-      url "https://github.com/travelingflwr/rex-sessions/releases/download/v0.1.0/rex-sessions_darwin_amd64.tar.gz"
-      sha256 "06509485e2d0f5924c4ca8604dc630fda66ef59ab85dce973ada971a0a1990aa"
+      url "https://github.com/travelingflwr/rex-sessions/releases/download/v0.2.0/rex-sessions_darwin_amd64.tar.gz"
+      sha256 "d9f826eabddad22e2158ccc2db392c999d3c2a623208fc773235f07ec9f653f5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/travelingflwr/rex-sessions/releases/download/v0.1.0/rex-sessions_linux_arm64.tar.gz"
-      sha256 "b5975fa1dd986757769a9a0e3f6fbec3500d53b8371092c00feffc91bd046b35"
+      url "https://github.com/travelingflwr/rex-sessions/releases/download/v0.2.0/rex-sessions_linux_arm64.tar.gz"
+      sha256 "d44b7657abff2e23d052df7eb17d1d3b826f8b67c6ae465d5be143db7883a454"
     end
     on_intel do
-      url "https://github.com/travelingflwr/rex-sessions/releases/download/v0.1.0/rex-sessions_linux_amd64.tar.gz"
-      sha256 "23dc4cd649a9cb94aa50eef665e2d5add3bf5ee8a763103058358037f544929a"
+      url "https://github.com/travelingflwr/rex-sessions/releases/download/v0.2.0/rex-sessions_linux_amd64.tar.gz"
+      sha256 "c318f9f53347f6c13a60df046e8f786c56157be53dba6c5677a7da1897952303"
     end
   end
 
@@ -43,6 +43,6 @@ class RexSessions < Formula
   end
 
   test do
-    assert_match "rexs v0.1.0", shell_output("#{bin}/rexs --version")
+    assert_match "rexs v0.2.0", shell_output("#{bin}/rexs --version")
   end
 end
