@@ -1,28 +1,28 @@
 class Rextree < Formula
   desc "Live file tree for Claude Code and Codex in a Rex pane"
   homepage "https://github.com/travelingflwr/rex-tree"
-  version "0.7.1"
+  version "0.7.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.7.1/rextree_darwin_arm64.tar.gz"
-      sha256 "f4304d600126551ba7a53f8be7f9ce8b318de955510db5b2fbf866282c3ba20e"
+      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.7.2/rextree_darwin_arm64.tar.gz"
+      sha256 "0ccb8ccc7771646b3aa67b904e0b988588cdf75842e5e3205941dfc46251d812"
     end
     on_intel do
-      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.7.1/rextree_darwin_amd64.tar.gz"
-      sha256 "24954849aed220df20439ac89f1db5472d43f73775eacaeab1758d69f751ecc9"
+      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.7.2/rextree_darwin_amd64.tar.gz"
+      sha256 "2af747ceb63e7529c7daa37d6136a1834b66d810bd9c3949c2c3f01fff7a6cc7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.7.1/rextree_linux_arm64.tar.gz"
-      sha256 "5481a8c2f223e000c79e6cdd824d665547794d9a3b446f8cae1b50ae1b57b118"
+      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.7.2/rextree_linux_arm64.tar.gz"
+      sha256 "453ef653ec194240d259998b4415c6fa6d590e3278f5d3bb4755afd228cb08e7"
     end
     on_intel do
-      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.7.1/rextree_linux_amd64.tar.gz"
-      sha256 "b18d65e613195ab3f17b5e68083479ab97949dd50ad91be94d1c70c6b07dfe73"
+      url "https://github.com/travelingflwr/rex-tree/releases/download/v0.7.2/rextree_linux_amd64.tar.gz"
+      sha256 "94557d3ef47a7c0b5f7ed2a0b8994b14f3388f84bccba6d6722806d3b7026578"
     end
   end
 
@@ -46,6 +46,6 @@ class Rextree < Formula
   end
 
   test do
-    assert_match "rextree v0.7.1", shell_output("#{bin}/rextree --version")
+    assert_match "rextree v0.7.2", shell_output("#{bin}/rextree --version")
   end
 end
